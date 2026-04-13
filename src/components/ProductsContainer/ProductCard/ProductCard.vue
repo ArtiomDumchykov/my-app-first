@@ -4,7 +4,7 @@
 
         <!-- <img :src="'./products/' + product.img" alt=product.productName"> -->
         <!-- <img :src="'./assets/products/' + product.img" alt="product.productName"> -->
-        <img :src="product.img" alt="product.productName">
+        <!-- <img :src="product.img" alt="product.productName"> -->
     </div>
     <p>id: {{ product.id }}</p>
     <p>productName: {{ product.productName }}</p>
